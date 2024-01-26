@@ -54,6 +54,13 @@ ip link show
 
 ``` sudo ip link set fpga0 up ``` <br>
 ``` ip link show``` <br>
+``` sudo ip addr add 192.168.100.2/24 dev fpga0 ``` <br>
+
+7. To make the server: 
+``` export TARGET=TARGET_NAME``` <br>
+change the TARGET_NAME with the board you are using. 
+
+``` make srv ```
 
 
 
