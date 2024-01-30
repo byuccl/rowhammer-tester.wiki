@@ -56,11 +56,16 @@ ip link show
 ``` ip link show``` <br>
 ``` sudo ip addr add 192.168.100.2/24 dev fpga0 ``` <br>
 
-7. To make the server: 
+7. Export the target based on the board you are using: 
 ``` export TARGET=TARGET_NAME``` <br>
 change the TARGET_NAME with the board you are using. 
 
-``` make srv ```
+8. 
+* To make the server for the ``` ddr4_datacenter_test_board ``` & ``` arty ```
+run the following command: ``` make srv ``` <br>
+* To make the server for the ``` nexys_video ``` & ``` nexys4_ddr ```
+run the following command: ``` litex_server --uart --uart-port /dev/ttyUSBX```
+replace X with the right USB number for the board
 
 
 
