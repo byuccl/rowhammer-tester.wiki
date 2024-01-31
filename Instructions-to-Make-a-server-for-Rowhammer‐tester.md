@@ -18,12 +18,12 @@ For boards that are using the etherbone, the following steps are necessary to ge
 
 In this case, the dongle is the ```enxa0cec8744ccb``` <br>
 
-3. Link the adapter to fpga0:
+3. Give the dongle an alternate name like: fpga0:
 ```
 sudo ip link property add dev enxa0cec8744ccb altname fpga0
 ```
 
-Check to see if it is successfully linked:
+Check to see if the alternate name is correct:
 ```
 ip addr show dev fpga0
 ```
@@ -50,7 +50,7 @@ sudo netplan apply
 ip link show
 ```
 
-6. Get the link to be up:
+6. Change the status of the interface to up:
 
 ``` sudo ip link set fpga0 up ``` <br>
 ``` ip link show``` <br>
@@ -60,7 +60,6 @@ ip link show
 ``` export TARGET=TARGET_NAME``` <br>
 change the TARGET_NAME with the board you are using. 
 
-8. 
 * To make the server for the ``` ddr4_datacenter_test_board ``` & ``` arty ```
 run the following command: ``` make srv ``` <br>
 * To make the server for the ``` nexys_video ``` & ``` nexys4_ddr ```
